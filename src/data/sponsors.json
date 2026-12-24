@@ -1,0 +1,167 @@
+[
+  {
+    "tier": "Diamond",
+    "items": [
+      {
+        "logo": "/images/sponsors/diamond-1.webp",
+        "url": null
+      }
+    ]
+  },
+  {
+    "tier": "Platinum",
+    "items": [
+      {
+        "logo": "/images/sponsors/platinum-1.webp",
+        "url": "http://www.isoft-services.com/"
+      },
+      {
+        "logo": "/images/sponsors/platinum-2.webp",
+        "url": "https://www.rockfordhomes.net/"
+      },
+      {
+        "logo": "/images/sponsors/platinum-3.webp",
+        "url": "https://www.vadhiohiofamilydental.com/"
+      },
+      {
+        "logo": "/images/sponsors/platinum-4.webp",
+        "url": "https://houseofbiryanisandkebabs.com/"
+      },
+      {
+        "logo": "/images/sponsors/platinum-5.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/platinum-6.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/platinum-7.webp",
+        "url": "https://www.reytechnology.com/"
+      }
+    ]
+  },
+  {
+    "tier": "Gold",
+    "items": [
+      {
+        "logo": "/images/sponsors/gold-1.webp",
+        "url": "https://www.dublinmetrodental.com/"
+      },
+      {
+        "logo": "/images/sponsors/gold-2.webp",
+        "url": "https://www.venutalasila.com"
+      },
+      {
+        "logo": "/images/sponsors/gold-3.webp",
+        "url": "https://softcorpinc.com"
+      },
+      {
+        "logo": "/images/sponsors/gold-4.webp",
+        "url": "https://rammohansanepalli.ikeyreality.com"
+      },
+      {
+        "logo": "/images/sponsors/gold-5.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/gold-6.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/gold-7.webp",
+        "url": "https://www.wyndhamhotels.com/microtel"
+      },
+      {
+        "logo": "/images/sponsors/gold-8.webp",
+        "url": "https://www.shapesbrow.com/"
+      }
+    ]
+  },
+  {
+    "tier": "Silver",
+    "items": [
+      {
+        "logo": "/images/sponsors/silver-1.webp",
+        "url": "http://www.oxonsys.com/"
+      },
+      {
+        "logo": "/images/sponsors/silver-2.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/silver-3.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/silver-4.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/silver-5.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/silver-6.webp",
+        "url": "https://www.aiconnectpro.com"
+      },
+      {
+        "logo": "/images/sponsors/silver-7.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/silver-8.webp",
+        "url": null
+      }
+    ]
+  },
+  {
+    "tier": "Individual",
+    "items": [
+      {
+        "logo": "/images/sponsors/individual-1.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-2.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-3.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-4.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-5.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-6.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-7.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-8.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-9.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-10.webp",
+        "url": null
+      },
+      {
+        "logo": "/images/sponsors/individual-11.webp",
+        "url": null
+      }
+    ]
+  }
+]

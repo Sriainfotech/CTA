@@ -1,0 +1,116 @@
+{
+  "about": {
+    "vision": "To help restore and build the identity, pride & self-respect of Telanganites and to be a part of developed, prosperous & vibrant Telangana region.",
+    "mission": "To provide a platform for all the like-minded, passionate & sympathetic people who understand and share the culture, heritage and values of Telangana, to participate in its socio-economic development."
+  },
+  "goals": [
+    "Preserve, maintain and carry forward the cultural heritage of Columbus Telangana Community.",
+    "Build a common platform for the CTA community",
+    "Assist and propagate cultural, literary, educational, social, and economic and community affairs of the people of Telangana Community.",
+    "Encourage and facilitate to follow the Telangana customs, traditions and values.",
+    "Foster friendship and understanding among Telangana’s and promote unity among the community.",
+    "Organize, encourage the charity events and programs for the benefit of the people in general and community in particular.",
+    "Initiate, promote and maintain unity, friendly, co-operative relations with other organizations in the Columbus and USA.",
+    "To help the local Telangana community with immigration updates/advices.",
+    "Co-ordinate, Initiate and Conduct Youth Program to know about culture, Art and etc.",
+    "To conduct at least 2 Health Camps."
+  ],
+  "benefits": {
+    "intro": [
+      "When you become a member, you are part of a prestigious local Telangana organization that is laser focused at promoting and preserving our Telangana culture by infusing our culture with western lifestyle. We take our charity and service-oriented activities personal. It’s not just about writing a check and calling it a day – we do it with passion and commitment to make a difference.",
+      "Your membership will drive CTA (a non-profit organization) to organize more cultural events and celebrate our Telangana festivals by bringing our community together.",
+      "Your CTA membership is a value-based membership as it pays for itself – below discounts from CTA and our sponsors will take care of the $50 membership fee:"
+    ],
+    "groups": [
+      {
+        "title": "CTA Member Perks",
+        "items": [
+          "Members get discounted tickets to CTA Signature and many other events",
+          "Members only workshops ( tennis , Badminton )",
+          "Members only education seminars",
+          "Eligible members will receive PVSA ( President Volunteer service award ) hours"
+        ]
+      },
+      {
+        "title": "Discounts on Dental",
+        "items": [
+          "Members are eligible to get free dental exam from our sponsors dental clinic at Graceland Dental",
+          "Members get 20% discount for Teeth Whitening at Vadhi Ohio Family Dental"
+        ]
+      },
+      {
+        "title": "Discounts on Children Tuition",
+        "items": [
+          "Members get discounts from Best Brains (offers sent through emails and WhatsApp groups)"
+        ]
+      },
+      {
+        "title": "Realtor & Home Maintenance",
+        "items": [
+          "Save on realtor commission when you Sell or Buy."
+        ]
+      },
+      {
+        "title": "Restaurants",
+        "note": "The member discounts at these restaurants are valid for Dine-ins but may not be applicable for Buffet and Party orders.",
+        "items": [
+          "Members get 10% off on dine-in and Carry-Out at Spice 9 Restaurant",
+          "Members get 5% off on dine-in and Carry-Out at Dawat Restaurant in Lewis Center",
+          "Members get 10% off at Rollz Rice for the first time"
+        ]
+      },
+      {
+        "title": "Discounts at Grocery Stores",
+        "items": [
+          "Members get 5% discount on an entire transaction at Patel Brothers",
+          "Members get 5% discount on an entire transaction at Indian Warehouse",
+          "Members get 5% discount on an entire transaction at Indian Grocers",
+          "Members get 5% discount on an entire transaction at Famous meat"
+        ]
+      }
+    ],
+    "outro": "Also, as CTA is a nonprofit organization all donations to CTA should be eligible for tax benefit. So, don’t delay, act now as many more member discounts are on the way."
+  },
+  "membership": [
+    {
+      "name": "Exclusive Membership",
+      "price": "$150"
+    },
+    {
+      "name": "Regular Membership",
+      "price": "$50"
+    },
+    {
+      "name": "Individual Sponsor",
+      "price": "$250"
+    },
+    {
+      "name": "Past CTA President",
+      "price": "$0"
+    },
+    {
+      "name": "Sponsor",
+      "price": "$0"
+    },
+    {
+      "name": "CTA Trustee",
+      "price": "$0"
+    },
+    {
+      "name": "CTA Advisory Board",
+      "price": "$0"
+    }
+  ],
+  "contact": {
+    "why": "CTA will also actively work to help other people in US and across the globe, by undertaking local community services (within USA).",
+    "address": "PO Box 903, Powell, OH - 43065",
+    "email": "contact@ctaohio.org",
+    "phone": "Front Desk: (614) 219-9044"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/ctaohio/",
+    "twitter": "https://twitter.com/ctaohio",
+    "youtube": "https://www.youtube.com/channel/UCMLZaWJoDZ2j96JUZMjyxaQ"
+  },
+  "smugmug": "https://ctaohio.smugmug.com/"
+}

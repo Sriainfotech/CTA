@@ -1,0 +1,466 @@
+{
+  "presidents": [
+    {
+      "name": "Madhunika Thatiparthy",
+      "img": "/images/people/president-madhunika-thatiparthy.webp"
+    },
+    {
+      "name": "Pranitha Aileni",
+      "img": "/images/people/president-pranitha-aileni.webp"
+    }
+  ],
+  "executive": [
+    {
+      "title": "Executive Committee",
+      "members": [
+        {
+          "name": "Suresh Mukhirala",
+          "role": "General Secretary",
+          "img": "/images/people/09012023220312suresh-mukhirala.webp"
+        }
+      ]
+    },
+    {
+      "title": "Finance",
+      "members": [
+        {
+          "name": "Arun Bandari",
+          "role": "Vice President Finance",
+          "img": "/images/people/09012023220527arun-bhandari.webp"
+        }
+      ]
+    },
+    {
+      "title": "Cultural & Arts",
+      "members": [
+        {
+          "name": "Vijay Konangeri",
+          "role": "Volunteer",
+          "img": "/images/people/31052025231039vijaykonangeri.webp"
+        },
+        {
+          "name": "Bindhu Anamdesi",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Swetha Beeravolu",
+          "role": "Advisor",
+          "img": "/images/people/31052025231116swethabeeravolu.webp"
+        },
+        {
+          "name": "Vandana Marri",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Archana Polusani",
+          "role": "Volunteer",
+          "img": "/images/people/31052025230944archana.webp"
+        },
+        {
+          "name": "Ranjikanth Antoji",
+          "role": "Vice President",
+          "img": "/images/people/31052025231018rajnikanthanantoji-culturalvicepresident.webp"
+        }
+      ]
+    },
+    {
+      "title": "Membership",
+      "members": [
+        {
+          "name": "Ramesh Gugulothu",
+          "role": "Vice President",
+          "img": "/images/people/09012023220013ramesh-gugulothu.webp"
+        },
+        {
+          "name": "Harish Munigala",
+          "role": "Volunteer",
+          "img": "/images/people/22012024000819harishmunigala.webp"
+        },
+        {
+          "name": "Dinesh Jaishwal",
+          "role": "Advisor",
+          "img": null
+        },
+        {
+          "name": "Ananthachary Rudroju",
+          "role": "",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Marketing & Communications",
+      "members": [
+        {
+          "name": "Satish Arra",
+          "role": "Chair",
+          "img": "/images/people/09012023220115satish-arra.webp"
+        }
+      ]
+    },
+    {
+      "title": "Charity",
+      "members": [
+        {
+          "name": "Ranjith Gampa",
+          "role": "Vice President",
+          "img": "/images/people/22012024000742ranjith-gampa.webp"
+        }
+      ]
+    },
+    {
+      "title": "Web Team",
+      "members": [
+        {
+          "name": "Sudhakar V",
+          "role": "Chair",
+          "img": null
+        },
+        {
+          "name": "Punnamchander Velpula",
+          "role": "Vice President",
+          "img": "/images/people/31052025232844dsc-6197-1.webp"
+        }
+      ]
+    },
+    {
+      "title": "Photography",
+      "members": [
+        {
+          "name": "Naresh Vanga",
+          "role": "Volunteer",
+          "img": "/images/people/22012024171602naresh-vanga.webp"
+        },
+        {
+          "name": "Sachin Aekula",
+          "role": "Vice President",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Sports",
+      "members": [
+        {
+          "name": "Maruthi Penchala",
+          "role": "Volunteer",
+          "img": "/images/people/09012023220436maruthi-penchala.webp"
+        },
+        {
+          "name": "Madhu Nalabolu",
+          "role": "Vice President",
+          "img": "/images/people/31052025231413madhureddynalabolu.webp"
+        },
+        {
+          "name": "Sravan Reddy Bandam",
+          "role": "Volunteer",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Event Management & Hospitality",
+      "members": [
+        {
+          "name": "Saikrishna Alladi",
+          "role": "Vice President",
+          "img": "/images/people/22012024000402sai-krishna-alladi.webp"
+        },
+        {
+          "name": "Pavithra Kota",
+          "role": "Volunteer",
+          "img": "/images/people/22012024001537pavithra-kota.webp"
+        }
+      ]
+    },
+    {
+      "title": "Decoration",
+      "members": [
+        {
+          "name": "Swathi Donthula",
+          "role": "Vice President Decoration",
+          "img": null
+        },
+        {
+          "name": "Pavani Thota",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Anukrishna Arabolu",
+          "role": "Advisor",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Youth",
+      "members": [
+        {
+          "name": "Harini Anantoji",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Sejal Tallapelli",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Eesha Thanneru",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Bhanu Donthula",
+          "role": "Vice President",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "members": [
+        {
+          "name": "Nagaraju Kesetty",
+          "role": "Volunteer",
+          "img": "/images/people/22012024000149nagaraju.webp"
+        },
+        {
+          "name": "Rajendar Dasari",
+          "role": "Vice President Food",
+          "img": "/images/people/22012024001456rajendra-dasari-1.webp"
+        },
+        {
+          "name": "Santhosh Reddy Maddi",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Shiva Pattem",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Sharan",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Karthik",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Madhu",
+          "role": "Volunteer",
+          "img": null
+        }
+      ]
+    },
+    {
+      "title": "Vendor Management",
+      "members": [
+        {
+          "name": "Srinivas Salandri",
+          "role": "Volunteer",
+          "img": null
+        },
+        {
+          "name": "Punnamchander Velpula",
+          "role": "Vice President",
+          "img": "/images/people/31052025232818dsc-6197-1.webp"
+        }
+      ]
+    },
+    {
+      "title": "Devotional",
+      "members": [
+        {
+          "name": "Vishnu Thoomula",
+          "role": "Volunteer",
+          "img": "/images/people/22012024000453vishnuvardan-thoomula.webp"
+        }
+      ]
+    },
+    {
+      "title": "Spiritual",
+      "members": [
+        {
+          "name": "Vishnuvardan Thoomula",
+          "role": "Vice President",
+          "img": "/images/people/22012024000433vishnuvardan-thoomula.webp"
+        },
+        {
+          "name": "Ramesh Vardha",
+          "role": "Chair",
+          "img": null
+        }
+      ]
+    }
+  ],
+  "advisory": [
+    {
+      "name": "Sridhar Billakanty",
+      "role": "Advisory",
+      "img": null
+    },
+    {
+      "name": "Anil Vadhi",
+      "role": "Advisory",
+      "img": null
+    },
+    {
+      "name": "Ashok Ellendhula",
+      "role": "Advisory",
+      "img": null
+    },
+    {
+      "name": "Mahesh Tanneru",
+      "role": "Advisory",
+      "img": null
+    },
+    {
+      "name": "Srikanth Gaddam",
+      "role": "Advisory",
+      "img": null
+    },
+    {
+      "name": "Amar Reddy",
+      "role": "Advisory",
+      "img": null
+    }
+  ],
+  "trustees": [
+    {
+      "name": "Ramesh Madhu",
+      "role": "Trustee",
+      "img": "/images/people/01012023180124rameshmadhu.webp"
+    },
+    {
+      "name": "Sajith Deshineni",
+      "role": "Trustee",
+      "img": "/images/people/past-president-sajith.webp"
+    },
+    {
+      "name": "Shravan Chiduruppa",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Manoj Pokala",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Krishna Kadari",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Pramod Janagama",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Raghu Reddy",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Srinivas Akula",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Venkat Tallepally",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Vikram Yerrabelli",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Vamshi Namala",
+      "role": "Trustee",
+      "img": null
+    },
+    {
+      "name": "Rohit Yama",
+      "role": "Trustee",
+      "img": null
+    }
+  ],
+  "pastPresidents": [
+    {
+      "name": "Anil Dhannapaneni",
+      "role": "President",
+      "year": "2009 - 2014",
+      "img": "/images/people/past-president-anil.webp"
+    },
+    {
+      "name": "Ramakrishna Kasarla",
+      "role": "President",
+      "year": "2015",
+      "img": "/images/people/past-president-ramakrishna.webp"
+    },
+    {
+      "name": "Pramod Janagama",
+      "role": "President",
+      "year": "2016",
+      "img": "/images/people/past-president-pramod.webp"
+    },
+    {
+      "name": "Krishna Kadari",
+      "role": "President",
+      "year": "2017",
+      "img": "/images/people/past-president-krishna.webp"
+    },
+    {
+      "name": "Manoj Pokala",
+      "role": "President",
+      "year": "2018",
+      "img": "/images/people/past-president-manoj.webp"
+    },
+    {
+      "name": "Sajith Deshineni",
+      "role": "President",
+      "year": "2019",
+      "img": "/images/people/past-president-sajith.webp"
+    },
+    {
+      "name": "Shravan Chiduruppa",
+      "role": "President",
+      "year": "2020",
+      "img": "/images/people/past-president-shravan.webp"
+    },
+    {
+      "name": "Vamshi Namala",
+      "role": "President",
+      "year": "2021",
+      "img": "/images/people/past-president-vamshi-namala.webp"
+    },
+    {
+      "name": "Rohit Yama",
+      "role": "President",
+      "year": "2022",
+      "img": "/images/people/past-president-rohit-yama.webp"
+    },
+    {
+      "name": "Ramesh Madhu",
+      "role": "President",
+      "year": "2023",
+      "img": "/images/people/past-presitent-rameshmadhu.webp"
+    },
+    {
+      "name": "Radhakrishna Tera",
+      "role": "President",
+      "year": "2024",
+      "img": "/images/people/pastpresident-rktera.webp"
+    }
+  ]
+}

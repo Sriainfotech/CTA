@@ -1,0 +1,42 @@
+{
+  "bathukamma": {
+    "src": "/images/photos/bathukamma.webp",
+    "w": 1600,
+    "h": 1066
+  },
+  "bathukammaSm": {
+    "src": "/images/photos/bathukamma-800.webp",
+    "w": 800,
+    "h": 533
+  },
+  "circle": {
+    "src": "/images/photos/bathukamma-circle.webp",
+    "w": 1600,
+    "h": 601
+  },
+  "cricket": {
+    "src": "/images/photos/cricket-champions.webp",
+    "w": 1600,
+    "h": 601
+  },
+  "goddess": {
+    "src": "/images/photos/bathukamma-idol.webp",
+    "w": 894,
+    "h": 601
+  },
+  "group": {
+    "src": "/images/photos/community-group.webp",
+    "w": 700,
+    "h": 297
+  },
+  "dance": {
+    "src": "/images/photos/bathukamma-dance.webp",
+    "w": 700,
+    "h": 299
+  },
+  "skyline": {
+    "src": "/images/brand/skyline.webp",
+    "w": 900,
+    "h": 268
+  }
+}
